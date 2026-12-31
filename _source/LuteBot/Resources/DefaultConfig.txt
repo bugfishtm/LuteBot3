@@ -1,0 +1,204 @@
+{
+  "Properties": [
+    {
+      "Item": "None",
+      "Value": ""
+    },
+    {
+      "Item": "SoundBoard",
+      "Value": "False"
+    },
+    {
+      "Item": "PlayList",
+      "Value": "False"
+    },
+    {
+      "Item": "TrackSelection",
+      "Value": "True"
+    },
+    {
+      "Item": "OnlineSync",
+      "Value": "False"
+    },
+    {
+      "Item": "LiveMidi",
+      "Value": "False"
+    },
+    {
+      "Item": "PartitionList",
+      "Value": "True"
+    },
+    {
+      "Item": "SoundEffects",
+      "Value": "False"
+    },
+    {
+      "Item": "ConsoleOpenMode",
+      "Value": "New"
+    },
+    {
+      "Item": "NoteConversionMode",
+      "Value": "0"
+    },
+    {
+      "Item": "LowestNoteId",
+      "Value": "0"
+    },
+    {
+      "Item": "AvaliableNoteCount",
+      "Value": "60"
+    },
+    {
+      "Item": "NoteCooldown",
+      "Value": "18"
+    },
+    {
+      "Item": "LowestPlayedNote",
+      "Value": "24"
+    },
+    {
+      "Item": "ForbidsChords",
+      "Value": "False"
+    },
+    {
+      "Item": "NumChords",
+      "Value": "6"
+    },
+    {
+      "Item": "DebugMode",
+      "Value": "False"
+    },
+    {
+      "Item": "Play",
+      "Value": "Add"
+    },
+    {
+      "Item": "Next",
+      "Value": "Multiply"
+    },
+    {
+      "Item": "Previous",
+      "Value": "Divide"
+    },
+    {
+      "Item": "Ready",
+      "Value": "Subtract"
+    },
+	{
+      "Item": "SynchronizedPlay",
+      "Value": "End"
+    },
+    {
+      "Item": "OpenConsole",
+      "Value": "Home"
+    },
+    {
+      "Item": "MordhauInputIniLocation",
+      "Value": ""
+    },
+    {
+      "Item": "UserSavedConsoleKey",
+      "Value": "Home"
+    },
+    {
+      "Item": "MainWindowPos",
+      "Value": "0|0"
+    },
+    {
+      "Item": "SoundBoardPos",
+      "Value": "0|0"
+    },
+    {
+      "Item": "PlayListPos",
+      "Value": "0|0"
+    },
+    {
+      "Item": "TrackSelectionPos",
+      "Value": "0|0"
+    },
+    {
+      "Item": "LiveMidiPos",
+      "Value": "0|0"
+    },
+    {
+      "Item": "PartitionListPos",
+      "Value": "0|0"
+    },
+    {
+      "Item": "LastPlaylistLocation",
+      "Value": ""
+    },
+    {
+      "Item": "LastSoundBoardLocation",
+      "Value": ""
+    },
+    {
+      "Item": "LastMidiDeviceUsed",
+      "Value": "-1"
+    },
+	{
+      "Item": "LastMidiLowBoundUsed",
+      "Value": "-1"
+    }
+	,{
+      "Item": "VirtualKeyboardBinds",
+      "Value": ""
+    },
+	{
+      "Item": "LiveMidiListen",
+      "Value": "Decimal"
+    },
+	{
+      "Item": "OutputDevice",
+      "Value": "0"
+    },
+	{
+      "Item": "Instrument",
+      "Value": "0"
+    },
+	{
+      "Item": "Server",
+      "Value": "127.0.0.1"
+    },
+    {
+      "Item": "FirstRun",
+      "Value": "True"
+    },
+    {
+      "Item": "LastVersion",
+      "Value": ""
+    },
+    {
+      "Item": "MajorUpdates",
+      "Value": "True"
+    },
+    {
+      "Item": "MinorUpdates",
+      "Value": "False"
+    },
+    {
+      "Item": "CheckForUpdates",
+      "Value": "True"
+    },
+    {
+      "Item": "MordhauPakPath",
+      "Value": ""
+    },
+    {
+      "Item": "OverwritePartitions",
+      "Value": "False"
+    },
+    {
+      "Item": "LiveMidiInstrument",
+      "Value": "0"
+    },
+    {
+      "Item": "LiveMidiOctaveShift",
+      "Value": "0"
+    },
+    {
+      "Item": "LiveMidiFoldNotes",
+      "Value": "True"
+    }
+  ]
+}
